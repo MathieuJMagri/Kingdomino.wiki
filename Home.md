@@ -17,6 +17,3 @@ At this page you will find guides to navigate our wiki page.
 Deliverable 1:
 
 For deliverable 1, the Constraints, Project Report, and The UML Diagram are all independent pages on our wiki. The Project Report contains the GUI Mock-Up as well as a link to the prototype.
-* [Constraints](https://github.com/McGill-ECSE223-Winter2020/ecse223-group-project-03/wiki/Constraints)
-* [Project Report](https://github.com/McGill-ECSE223-Winter2020/ecse223-group-project-03/wiki/Project-Report)
-* [The UML Diagram](https://github.com/McGill-ECSE223-Winter2020/ecse223-group-project-03/wiki/The-UML-diagram)
